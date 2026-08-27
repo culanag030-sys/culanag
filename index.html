@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -10,12 +9,18 @@
 
     <header class="header">
         <h1>Student Profile</h1>
+        <button id="menuBtn" class="menu-toggle" aria-label="Toggle Navigation">
+            ☰
+        </button>
+      <nav id="navMenu" class="nav-menu">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
     </header>
-
     <main class="container">
-        <!-- Profile Overview Section -->
         <section class="profile-card">
-            <img src="A.jpg" class="profile-img" alt="Profile Picture">
+            <img src="A.jpg" alt="Profile Picture" class="profile-img">
             <h2 class="student-name">Tristan T. Culanag</h2>
             <p class="program-year">BS Computer Science - Robotics</p>
             
@@ -23,16 +28,14 @@
             <p id="displayMessage" class="hidden-message"></p>
         </section>
 
-        <!-- Biography Section -->
-        <section class="info-section">
+        <section id="about" class="info-section">
             <h3>About Me</h3>
             <p>
-              I am a 3rd-year Computer Science student with a focus on Robotics. I combine software development, algorithm design, and hardware integration to build intelligent automated systems.
+                "Hello! I am 3rd-year Computer Science student specialized in Robotics, Passionate about building autonomous systems, exploring microcontrollers, and building intelligent web applications."
             </p>
         </section>
 
-        <!-- Skills Section -->
-        <section class="info-section">
+        <section id="skills" class="info-section">
             <h3>Skills</h3>
             <ul class="skills-list">
                 <li>HTML5 & CSS3</li>
@@ -40,15 +43,13 @@
                 <li>Responsive Web Design</li>
             </ul>
         </section>
-
-        <!-- Contact Section -->
-        <section class="info-section">
+      
+        <section id="contact" class="info-section">
             <h3>Contact Information</h3>
-            <p><strong>Email:</strong> tculanag03@gmail.com</p>
-            <p><strong>Location:</strong> Bayombong Nueva Vizcaya, Philippines</p>
+            <p><strong>Email:</strong> <a href="mailto:student@nvsu.edu.ph" style="color: #f97316;">Tculanag03@gmail.com</a></p>
+            <p><strong>Location:</strong> Bayombong, Nueva Vizcaya, Philippines</p>
         </section>
     </main>
-
     <script src="script.js"></script>
 </body>
 </html>
